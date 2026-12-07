@@ -1,0 +1,7 @@
+makefun-keypair.json
+.credential*
+credentials
+transcripts.tar.gz
+__pycache__/
+*.pyc
+.DS_Store
